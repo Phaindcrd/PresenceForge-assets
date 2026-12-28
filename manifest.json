@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "baseUrl": "https://phaindcrd.github.io/PresenceForge-assets/assets/",
-  "updatedAt": "2026-12-28T04:06:48Z",
+  "updatedAt": "2026-12-28T05:35:41Z",
   "assets": [
     {
       "id": "anime_anya_cruise",
@@ -305,6 +305,386 @@
       ],
       "presetIds": [],
       "attribution": "Curated static anime artwork (Comet twilight)",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "avatar_aki_kon",
+      "path": "avatar/avatar_aki_kon.png",
+      "originalFilename": "avatar_aki_kon.png",
+      "format": "png",
+      "animated": false,
+      "frameCount": 1,
+      "width": 256,
+      "height": 256,
+      "sizeBytes": 106475,
+      "sha256": "c2086a2e1e6e1fa220d4a7a34d2acc8bde93cbce164d749d5130926c4a1fbada",
+      "categories": [
+        "avatar",
+        "anime"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime character portrait avatar",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "avatar_bocchi_kita",
+      "path": "avatar/avatar_bocchi_kita.png",
+      "originalFilename": "avatar_bocchi_kita.png",
+      "format": "png",
+      "animated": false,
+      "frameCount": 1,
+      "width": 256,
+      "height": 256,
+      "sizeBytes": 99224,
+      "sha256": "b11dcd09404e5a7b2dec99810f527076a40f77b140fce8b8e899d83c599f5142",
+      "categories": [
+        "avatar",
+        "anime"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime character portrait avatar",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "avatar_bocchi_ryo",
+      "path": "avatar/avatar_bocchi_ryo.png",
+      "originalFilename": "avatar_bocchi_ryo.png",
+      "format": "png",
+      "animated": false,
+      "frameCount": 1,
+      "width": 256,
+      "height": 256,
+      "sizeBytes": 121749,
+      "sha256": "c2a24e5968cc7dca27f555b02d0e22497e44a06cede40315ed71f72cb8ae3a15",
+      "categories": [
+        "avatar",
+        "anime"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime character portrait avatar",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "avatar_david_cyber",
+      "path": "avatar/avatar_david_cyber.png",
+      "originalFilename": "avatar_david_cyber.png",
+      "format": "png",
+      "animated": false,
+      "frameCount": 1,
+      "width": 256,
+      "height": 256,
+      "sizeBytes": 106866,
+      "sha256": "a9da9fe8a515155bfbb46040f856760f99dbb0293e55292b3aa50f307e57f5ac",
+      "categories": [
+        "avatar",
+        "anime"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime character portrait avatar",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "avatar_frieren_soft",
+      "path": "avatar/avatar_frieren_soft.png",
+      "originalFilename": "avatar_frieren_soft.png",
+      "format": "png",
+      "animated": false,
+      "frameCount": 1,
+      "width": 256,
+      "height": 256,
+      "sizeBytes": 76096,
+      "sha256": "bd9b57befe716b779f0e4666d7f2645a80edb40db442063d2e4589c9ac1acc20",
+      "categories": [
+        "avatar",
+        "anime"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime character portrait avatar",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "avatar_gojo_void",
+      "path": "avatar/avatar_gojo_void.png",
+      "originalFilename": "avatar_gojo_void.png",
+      "format": "png",
+      "animated": false,
+      "frameCount": 1,
+      "width": 256,
+      "height": 256,
+      "sizeBytes": 66947,
+      "sha256": "a07062fd5a3ad9c13eb814d7408bf053c15c31702f801e76b7207dddff7835ed",
+      "categories": [
+        "avatar",
+        "anime"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime character portrait avatar",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "avatar_kaguya_catphones",
+      "path": "avatar/avatar_kaguya_catphones.png",
+      "originalFilename": "avatar_kaguya_catphones.png",
+      "format": "png",
+      "animated": false,
+      "frameCount": 1,
+      "width": 256,
+      "height": 256,
+      "sizeBytes": 83892,
+      "sha256": "5d977eb6e28e9c703e2853d3161ad9aaf58f44d8b66f2bfcfe841a02a50144f9",
+      "categories": [
+        "avatar",
+        "anime"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime character portrait avatar",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "avatar_kaguya_peace",
+      "path": "avatar/avatar_kaguya_peace.png",
+      "originalFilename": "avatar_kaguya_peace.png",
+      "format": "png",
+      "animated": false,
+      "frameCount": 1,
+      "width": 256,
+      "height": 256,
+      "sizeBytes": 87653,
+      "sha256": "6c02fe711c4091302aac5b99b99cecf4cfe8a49b6605fcea3e0ab5118be53cd2",
+      "categories": [
+        "avatar",
+        "anime"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime character portrait avatar",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "avatar_kaneki_mask",
+      "path": "avatar/avatar_kaneki_mask.png",
+      "originalFilename": "avatar_kaneki_mask.png",
+      "format": "png",
+      "animated": false,
+      "frameCount": 1,
+      "width": 256,
+      "height": 256,
+      "sizeBytes": 98459,
+      "sha256": "e08974c07fb5c560048628d9a7aeb15dbc21a9de49c930e885b0a3a332cd4338",
+      "categories": [
+        "avatar",
+        "anime"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime character portrait avatar",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "avatar_lofi_girl",
+      "path": "avatar/avatar_lofi_girl.png",
+      "originalFilename": "avatar_lofi_girl.png",
+      "format": "png",
+      "animated": false,
+      "frameCount": 1,
+      "width": 256,
+      "height": 256,
+      "sizeBytes": 103418,
+      "sha256": "7fa05b73709b633ca9d37b670718fa416dbc851e2390d38feb5bc6e022bca0f8",
+      "categories": [
+        "avatar",
+        "anime"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime character portrait avatar",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "avatar_lucy_moon",
+      "path": "avatar/avatar_lucy_moon.png",
+      "originalFilename": "avatar_lucy_moon.png",
+      "format": "png",
+      "animated": false,
+      "frameCount": 1,
+      "width": 256,
+      "height": 256,
+      "sizeBytes": 110998,
+      "sha256": "40e3e4772a21a70c623048c9b5db76a0613308e94f89a6cc35226ed93f390292",
+      "categories": [
+        "avatar",
+        "anime"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime character portrait avatar",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "avatar_makima_pastel",
+      "path": "avatar/avatar_makima_pastel.png",
+      "originalFilename": "avatar_makima_pastel.png",
+      "format": "png",
+      "animated": false,
+      "frameCount": 1,
+      "width": 256,
+      "height": 256,
+      "sizeBytes": 112939,
+      "sha256": "c7a106fd7bed4ec8abc2ca3e1f4d007bee1f558f5b2e42fb343f0cdc762c9751",
+      "categories": [
+        "avatar",
+        "anime"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime character portrait avatar",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "avatar_oshi_ai_eyes",
+      "path": "avatar/avatar_oshi_ai_eyes.png",
+      "originalFilename": "avatar_oshi_ai_eyes.png",
+      "format": "png",
+      "animated": false,
+      "frameCount": 1,
+      "width": 256,
+      "height": 256,
+      "sizeBytes": 96162,
+      "sha256": "0a361a8ffaf173ebf7bc1b4539614b79d3d92faa9bc543459d11e4a2d5ddbebc",
+      "categories": [
+        "avatar",
+        "anime"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime character portrait avatar",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "avatar_oshi_ai_wink",
+      "path": "avatar/avatar_oshi_ai_wink.png",
+      "originalFilename": "avatar_oshi_ai_wink.png",
+      "format": "png",
+      "animated": false,
+      "frameCount": 1,
+      "width": 256,
+      "height": 256,
+      "sizeBytes": 115918,
+      "sha256": "ada5092629e4eea7192b98cb6eefc3bec2b832b56b9895e16db48ac084fdf9b0",
+      "categories": [
+        "avatar",
+        "anime"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime character portrait avatar",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "avatar_oshi_ruby",
+      "path": "avatar/avatar_oshi_ruby.png",
+      "originalFilename": "avatar_oshi_ruby.png",
+      "format": "png",
+      "animated": false,
+      "frameCount": 1,
+      "width": 256,
+      "height": 256,
+      "sizeBytes": 74857,
+      "sha256": "6df70c5d1886421d3afe9c3a92249d4822257791e174e2d3e15e790b01c048db",
+      "categories": [
+        "avatar",
+        "anime"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime character portrait avatar",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "avatar_shinobu_grace",
+      "path": "avatar/avatar_shinobu_grace.png",
+      "originalFilename": "avatar_shinobu_grace.png",
+      "format": "png",
+      "animated": false,
+      "frameCount": 1,
+      "width": 256,
+      "height": 256,
+      "sizeBytes": 121628,
+      "sha256": "65d23e7ac8db92812468e6ef6b8eb374d3c13da0a99fdfffab7b80ad95413b6f",
+      "categories": [
+        "avatar",
+        "anime"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime character portrait avatar",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "avatar_totoro_cozy",
+      "path": "avatar/avatar_totoro_cozy.png",
+      "originalFilename": "avatar_totoro_cozy.png",
+      "format": "png",
+      "animated": false,
+      "frameCount": 1,
+      "width": 256,
+      "height": 256,
+      "sizeBytes": 63702,
+      "sha256": "36b4e0e4763a073cc2b8911fc4f8022e3547d295be97b300a8c3e7e007ff261f",
+      "categories": [
+        "avatar",
+        "anime"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime character portrait avatar",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "avatar_violet_snow",
+      "path": "avatar/avatar_violet_snow.png",
+      "originalFilename": "avatar_violet_snow.png",
+      "format": "png",
+      "animated": false,
+      "frameCount": 1,
+      "width": 256,
+      "height": 256,
+      "sizeBytes": 100308,
+      "sha256": "582664a2a61be367f688a87503aac7cbe15b97e632eb4cbb39373cde8a691f20",
+      "categories": [
+        "avatar",
+        "anime"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime character portrait avatar",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "avatar_yachiyo_moon",
+      "path": "avatar/avatar_yachiyo_moon.png",
+      "originalFilename": "avatar_yachiyo_moon.png",
+      "format": "png",
+      "animated": false,
+      "frameCount": 1,
+      "width": 256,
+      "height": 256,
+      "sizeBytes": 86562,
+      "sha256": "79a6744e95e03dde190f42240bb1c2663d9a314714a02594f95178e614ab65f4",
+      "categories": [
+        "avatar",
+        "anime"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime character portrait avatar",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "avatar_yachiyo_smile",
+      "path": "avatar/avatar_yachiyo_smile.png",
+      "originalFilename": "avatar_yachiyo_smile.png",
+      "format": "png",
+      "animated": false,
+      "frameCount": 1,
+      "width": 256,
+      "height": 256,
+      "sizeBytes": 113568,
+      "sha256": "ab59ad21c593c0bb3ef767ea61b9939ea27dd3a42fe2b8f7ad50730b315e145d",
+      "categories": [
+        "avatar",
+        "anime"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime character portrait avatar",
       "permission": "owner-authorized-public"
     },
     {
@@ -749,6 +1129,63 @@
       "permission": "owner-authorized-public"
     },
     {
+      "id": "gif_chibi_anya_heh",
+      "path": "gif/meme-seasonal/chibi_anya_heh.gif",
+      "originalFilename": "chibi_anya_heh.gif",
+      "format": "gif",
+      "animated": true,
+      "frameCount": 14,
+      "width": 200,
+      "height": 200,
+      "sizeBytes": 81177,
+      "sha256": "b80fd61db980a6294bfd8dfa489c553837c2a9ba6852fb79c3df2ecd9ced5dde",
+      "categories": [
+        "meme-seasonal",
+        "anime"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime chibi GIF (Spy x Family)",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "gif_chibi_bocchi_panic",
+      "path": "gif/rhythm-indie/chibi_bocchi_panic.gif",
+      "originalFilename": "chibi_bocchi_panic.gif",
+      "format": "gif",
+      "animated": true,
+      "frameCount": 37,
+      "width": 498,
+      "height": 498,
+      "sizeBytes": 710084,
+      "sha256": "bff423e8abccf668aae3e2eead94c9b29826c93da80ab93601c60089800047e2",
+      "categories": [
+        "rhythm-indie",
+        "meme-seasonal"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime chibi GIF (Bocchi the Rock)",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "gif_chibi_fern_pout",
+      "path": "gif/anime/chibi_fern_pout.gif",
+      "originalFilename": "chibi_fern_pout.gif",
+      "format": "gif",
+      "animated": true,
+      "frameCount": 5,
+      "width": 256,
+      "height": 256,
+      "sizeBytes": 121556,
+      "sha256": "ea91a110d805d6764b983c4c56b2320b7b73113165cf5416b5afb9054ee9f204",
+      "categories": [
+        "anime",
+        "romantic-soft"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime chibi GIF (Frieren)",
+      "permission": "owner-authorized-public"
+    },
+    {
       "id": "gif_cyber_cpk_idol_dance",
       "path": "gif/cybercore/cpk_neon_idol_dance.gif",
       "originalFilename": "cpk_neon_idol_dance.gif",
@@ -914,6 +1351,25 @@
       "permission": "owner-authorized-public"
     },
     {
+      "id": "gif_eboy_marin_smile",
+      "path": "gif/eboy-egirl/anime_marin_smile.gif",
+      "originalFilename": "anime_marin_smile.gif",
+      "format": "gif",
+      "animated": true,
+      "frameCount": 72,
+      "width": 498,
+      "height": 333,
+      "sizeBytes": 3166638,
+      "sha256": "88f3f86cf9fa43432e7cbd1b40778af5fd35006a5e0bf00bf6c37e2d33298704",
+      "categories": [
+        "eboy-egirl",
+        "romantic-soft"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime GIF (Marin smile)",
+      "permission": "owner-authorized-public"
+    },
+    {
       "id": "gif_eboy_oshi_ai_eyes",
       "path": "gif/eboy-egirl/oshi_ai_star_eyes.gif",
       "originalFilename": "oshi_ai_star_eyes.gif",
@@ -949,6 +1405,25 @@
       ],
       "presetIds": [],
       "attribution": "Curated anime GIF (Oshi no Ko idol)",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "gif_eboy_zerotwo_smile",
+      "path": "gif/eboy-egirl/anime_zero_two_smile.gif",
+      "originalFilename": "anime_zero_two_smile.gif",
+      "format": "gif",
+      "animated": true,
+      "frameCount": 20,
+      "width": 498,
+      "height": 468,
+      "sizeBytes": 2054110,
+      "sha256": "23163f0bba1a366e21f5ebe2aa9c7ba3672563ee64399827ffd291cc699ca881",
+      "categories": [
+        "eboy-egirl",
+        "anime"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime GIF (Zero Two smile)",
       "permission": "owner-authorized-public"
     },
     {
@@ -1012,6 +1487,25 @@
         "aes_gaming_01"
       ],
       "attribution": "Jujutsu Kaisen fan GIF (owner-curated)",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "gif_gaming_killua_spark",
+      "path": "gif/gaming/anime_killua_spark.gif",
+      "originalFilename": "anime_killua_spark.gif",
+      "format": "gif",
+      "animated": true,
+      "frameCount": 12,
+      "width": 494,
+      "height": 498,
+      "sizeBytes": 1397443,
+      "sha256": "5403653cd50c5523aee3bf518f27159d0d71e63b59e165beb34f60bba8999e83",
+      "categories": [
+        "gaming",
+        "cybercore"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime GIF (Killua lightning)",
       "permission": "owner-authorized-public"
     },
     {
@@ -1247,6 +1741,25 @@
       ],
       "presetIds": [],
       "attribution": "Curated midnight neon window anime GIF",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "gif_lofi_pixel_ramen",
+      "path": "gif/lofi-dreamcore/pixel_rain_ramen.gif",
+      "originalFilename": "pixel_rain_ramen.gif",
+      "format": "gif",
+      "animated": true,
+      "frameCount": 52,
+      "width": 498,
+      "height": 264,
+      "sizeBytes": 1986903,
+      "sha256": "c79dc5ffe40f75607ce16a39fa64f5f597164d1f6382bd3685600708bfbad108",
+      "categories": [
+        "lofi-dreamcore",
+        "cybercore"
+      ],
+      "presetIds": [],
+      "attribution": "Curated pixel-art rainy cafe GIF",
       "permission": "owner-authorized-public"
     },
     {
@@ -1565,6 +2078,25 @@
         "aes_romantic_02"
       ],
       "attribution": "Frieren fan GIF (owner-curated)",
+      "permission": "owner-authorized-public"
+    },
+    {
+      "id": "gif_soft_howl_stars",
+      "path": "gif/romantic-soft/anime_howl_stars.gif",
+      "originalFilename": "anime_howl_stars.gif",
+      "format": "gif",
+      "animated": true,
+      "frameCount": 24,
+      "width": 498,
+      "height": 337,
+      "sizeBytes": 1827815,
+      "sha256": "e9690dfa0747de4c418cfc28539ec1802fc1ec6e2f48f6587f9bd2a1d008a331",
+      "categories": [
+        "romantic-soft",
+        "lofi-dreamcore"
+      ],
+      "presetIds": [],
+      "attribution": "Curated anime GIF (Starfield dance)",
       "permission": "owner-authorized-public"
     },
     {
