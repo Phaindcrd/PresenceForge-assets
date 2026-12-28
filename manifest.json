@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "baseUrl": "https://phaindcrd.github.io/PresenceForge-assets/assets/",
-  "updatedAt": "2026-12-28T05:35:41Z",
+  "updatedAt": "2026-12-28T13:10:00Z",
   "assets": [
     {
       "id": "anime_anya_cruise",
-      "path": "anime/anime_anya_cruise.png",
+      "path": "anime/anime_anya_cruise_v2.png",
       "originalFilename": "anime_anya_cruise.png",
       "format": "png",
       "animated": false,
@@ -62,7 +62,7 @@
     },
     {
       "id": "anime_ghibli_train",
-      "path": "anime/anime_ghibli_train.png",
+      "path": "anime/anime_ghibli_train_v2.png",
       "originalFilename": "anime_ghibli_train.png",
       "format": "png",
       "animated": false,
@@ -157,7 +157,7 @@
     },
     {
       "id": "anime_miku_stage",
-      "path": "anime/anime_miku_stage.png",
+      "path": "anime/anime_miku_stage_v2.png",
       "originalFilename": "anime_miku_stage.png",
       "format": "png",
       "animated": false,
@@ -214,7 +214,7 @@
     },
     {
       "id": "anime_sukuna_shrine",
-      "path": "anime/anime_sukuna_shrine.png",
+      "path": "anime/anime_sukuna_shrine_v2.png",
       "originalFilename": "anime_sukuna_shrine.png",
       "format": "png",
       "animated": false,
@@ -271,7 +271,7 @@
     },
     {
       "id": "anime_violet_snowfall",
-      "path": "anime/anime_violet_snowfall.png",
+      "path": "anime/anime_violet_snowfall_v2.png",
       "originalFilename": "anime_violet_snowfall.png",
       "format": "png",
       "animated": false,
@@ -309,7 +309,7 @@
     },
     {
       "id": "avatar_aki_kon",
-      "path": "avatar/avatar_aki_kon.png",
+      "path": "avatar/avatar_aki_kon_v2.png",
       "originalFilename": "avatar_aki_kon.png",
       "format": "png",
       "animated": false,
@@ -328,7 +328,7 @@
     },
     {
       "id": "avatar_bocchi_kita",
-      "path": "avatar/avatar_bocchi_kita.png",
+      "path": "avatar/avatar_bocchi_kita_v2.png",
       "originalFilename": "avatar_bocchi_kita.png",
       "format": "png",
       "animated": false,
@@ -366,7 +366,7 @@
     },
     {
       "id": "avatar_david_cyber",
-      "path": "avatar/avatar_david_cyber.png",
+      "path": "avatar/avatar_david_cyber_v2.png",
       "originalFilename": "avatar_david_cyber.png",
       "format": "png",
       "animated": false,
@@ -385,7 +385,7 @@
     },
     {
       "id": "avatar_frieren_soft",
-      "path": "avatar/avatar_frieren_soft.png",
+      "path": "avatar/avatar_frieren_soft_v2.png",
       "originalFilename": "avatar_frieren_soft.png",
       "format": "png",
       "animated": false,
@@ -423,7 +423,7 @@
     },
     {
       "id": "avatar_kaguya_catphones",
-      "path": "avatar/avatar_kaguya_catphones.png",
+      "path": "avatar/avatar_kaguya_catphones_v2.png",
       "originalFilename": "avatar_kaguya_catphones.png",
       "format": "png",
       "animated": false,
@@ -461,7 +461,7 @@
     },
     {
       "id": "avatar_kaneki_mask",
-      "path": "avatar/avatar_kaneki_mask.png",
+      "path": "avatar/avatar_kaneki_mask_v2.png",
       "originalFilename": "avatar_kaneki_mask.png",
       "format": "png",
       "animated": false,
@@ -480,7 +480,7 @@
     },
     {
       "id": "avatar_lofi_girl",
-      "path": "avatar/avatar_lofi_girl.png",
+      "path": "avatar/avatar_lofi_girl_v2.png",
       "originalFilename": "avatar_lofi_girl.png",
       "format": "png",
       "animated": false,
@@ -499,7 +499,7 @@
     },
     {
       "id": "avatar_lucy_moon",
-      "path": "avatar/avatar_lucy_moon.png",
+      "path": "avatar/avatar_lucy_moon_v2.png",
       "originalFilename": "avatar_lucy_moon.png",
       "format": "png",
       "animated": false,
@@ -518,7 +518,7 @@
     },
     {
       "id": "avatar_makima_pastel",
-      "path": "avatar/avatar_makima_pastel.png",
+      "path": "avatar/avatar_makima_pastel_v2.png",
       "originalFilename": "avatar_makima_pastel.png",
       "format": "png",
       "animated": false,
@@ -537,7 +537,7 @@
     },
     {
       "id": "avatar_oshi_ai_eyes",
-      "path": "avatar/avatar_oshi_ai_eyes.png",
+      "path": "avatar/avatar_oshi_ai_eyes_v2.png",
       "originalFilename": "avatar_oshi_ai_eyes.png",
       "format": "png",
       "animated": false,
@@ -575,7 +575,7 @@
     },
     {
       "id": "avatar_oshi_ruby",
-      "path": "avatar/avatar_oshi_ruby.png",
+      "path": "avatar/avatar_oshi_ruby_v2.png",
       "originalFilename": "avatar_oshi_ruby.png",
       "format": "png",
       "animated": false,
@@ -594,7 +594,7 @@
     },
     {
       "id": "avatar_shinobu_grace",
-      "path": "avatar/avatar_shinobu_grace.png",
+      "path": "avatar/avatar_shinobu_grace_v2.png",
       "originalFilename": "avatar_shinobu_grace.png",
       "format": "png",
       "animated": false,
@@ -613,7 +613,7 @@
     },
     {
       "id": "avatar_totoro_cozy",
-      "path": "avatar/avatar_totoro_cozy.png",
+      "path": "avatar/avatar_totoro_cozy_v2.png",
       "originalFilename": "avatar_totoro_cozy.png",
       "format": "png",
       "animated": false,
@@ -632,7 +632,7 @@
     },
     {
       "id": "avatar_violet_snow",
-      "path": "avatar/avatar_violet_snow.png",
+      "path": "avatar/avatar_violet_snow_v2.png",
       "originalFilename": "avatar_violet_snow.png",
       "format": "png",
       "animated": false,
@@ -651,7 +651,7 @@
     },
     {
       "id": "avatar_yachiyo_moon",
-      "path": "avatar/avatar_yachiyo_moon.png",
+      "path": "avatar/avatar_yachiyo_moon_v2.png",
       "originalFilename": "avatar_yachiyo_moon.png",
       "format": "png",
       "animated": false,
@@ -670,7 +670,7 @@
     },
     {
       "id": "avatar_yachiyo_smile",
-      "path": "avatar/avatar_yachiyo_smile.png",
+      "path": "avatar/avatar_yachiyo_smile_v2.png",
       "originalFilename": "avatar_yachiyo_smile.png",
       "format": "png",
       "animated": false,
@@ -1005,7 +1005,7 @@
     },
     {
       "id": "gif_anime_cpk_trio_stage",
-      "path": "gif/anime/cpk_trio_stage_glow.gif",
+      "path": "gif/anime/cpk_trio_stage_glow_v2.gif",
       "originalFilename": "cpk_trio_stage_glow.gif",
       "format": "gif",
       "animated": true,
@@ -1130,7 +1130,7 @@
     },
     {
       "id": "gif_chibi_anya_heh",
-      "path": "gif/meme-seasonal/chibi_anya_heh.gif",
+      "path": "gif/meme-seasonal/chibi_anya_heh_v2.gif",
       "originalFilename": "chibi_anya_heh.gif",
       "format": "gif",
       "animated": true,
@@ -1333,7 +1333,7 @@
     },
     {
       "id": "gif_eboy_makima_pop",
-      "path": "gif/eboy-egirl/anime_makima_pop.gif",
+      "path": "gif/eboy-egirl/anime_makima_pop_v2.gif",
       "originalFilename": "anime_makima_pop.gif",
       "format": "gif",
       "animated": true,
@@ -1548,7 +1548,7 @@
     },
     {
       "id": "gif_goth_crimson_rain",
-      "path": "gif/emo-gothic/anime_crimson_rain.gif",
+      "path": "gif/emo-gothic/anime_crimson_rain_v2.gif",
       "originalFilename": "anime_crimson_rain.gif",
       "format": "gif",
       "animated": true,
@@ -1939,7 +1939,7 @@
     },
     {
       "id": "gif_retro_space_cowboy",
-      "path": "gif/minimal-retro/space_cowboy_retro.gif",
+      "path": "gif/minimal-retro/space_cowboy_retro_v2.gif",
       "originalFilename": "space_cowboy_retro.gif",
       "format": "gif",
       "animated": true,
@@ -2038,7 +2038,7 @@
     },
     {
       "id": "gif_soft_cpk_yachiyo_jellyfish",
-      "path": "gif/romantic-soft/cpk_yachiyo_jellyfish.gif",
+      "path": "gif/romantic-soft/cpk_yachiyo_jellyfish_v2.gif",
       "originalFilename": "cpk_yachiyo_jellyfish.gif",
       "format": "gif",
       "animated": true,
@@ -2120,7 +2120,7 @@
     },
     {
       "id": "gif_soft_sakura_rain",
-      "path": "gif/romantic-soft/sakura_rain_petals.gif",
+      "path": "gif/romantic-soft/sakura_rain_petals_v2.gif",
       "originalFilename": "sakura_rain_petals.gif",
       "format": "gif",
       "animated": true,
@@ -2161,7 +2161,7 @@
     },
     {
       "id": "gif_soft_yourname_comet",
-      "path": "gif/romantic-soft/yourname_comet_sky.gif",
+      "path": "gif/romantic-soft/yourname_comet_sky_v2.gif",
       "originalFilename": "yourname_comet_sky.gif",
       "format": "gif",
       "animated": true,
