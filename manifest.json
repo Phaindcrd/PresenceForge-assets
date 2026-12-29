@@ -2372,7 +2372,11 @@
         "painting"
       ],
       "presetIds": [],
-      "attribution": "Under the Wave off Kanagawa - Katsushika Hokusai (The Met, CC0)"
+      "attribution": "Under the Wave off Kanagawa - Katsushika Hokusai (The Met, CC0)",
+      "sha256": "7911eedd78d5727757f6861800972802401ab1cb32cd95f4f8628897e662a290",
+      "originalFilename": "art_great_wave.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "art_impressionist_garden",
@@ -2387,7 +2391,11 @@
         "painting"
       ],
       "presetIds": [],
-      "attribution": "Water Lilies (Agapanthus) - Claude Monet (Cleveland Museum of Art, CC0)"
+      "attribution": "Water Lilies (Agapanthus) - Claude Monet (Cleveland Museum of Art, CC0)",
+      "sha256": "f3b23602d3638da31b1880e247fd24cc844856843f25e1c540b75b4319668065",
+      "originalFilename": "art_impressionist_garden.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "art_moonlight_sea",
@@ -2402,7 +2410,11 @@
         "painting"
       ],
       "presetIds": [],
-      "attribution": "Point Judith, Rhode Island - Martin Johnson Heade (Cleveland Museum of Art, CC0)"
+      "attribution": "Point Judith, Rhode Island - Martin Johnson Heade (Cleveland Museum of Art, CC0)",
+      "sha256": "0cd6caab99264f53ea44d4631573814bd40b29699d52e6ed27e486512169843e",
+      "originalFilename": "art_moonlight_sea.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "art_oil_palette",
@@ -2417,7 +2429,11 @@
         "painting"
       ],
       "presetIds": [],
-      "attribution": "Artist studio oil paint jars and brushes (Flickr public photography)"
+      "attribution": "Artist studio oil paint jars and brushes (Flickr public photography)",
+      "sha256": "2122038a3c44896ebad6e9988a5504af2f447163ff034ab0cc6be22d8beabf0b",
+      "originalFilename": "art_oil_palette.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "art_starry_night",
@@ -2432,7 +2448,11 @@
         "painting"
       ],
       "presetIds": [],
-      "attribution": "The Starry Night - Vincent van Gogh (1889, Public Domain)"
+      "attribution": "The Starry Night - Vincent van Gogh (1889, Public Domain)",
+      "sha256": "109cb3a9e67f295994bb0675ba1acee0a73159b7a902021f16c9cce4296d39e7",
+      "originalFilename": "art_starry_night.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "art_wheat_cypresses",
@@ -2447,7 +2467,11 @@
         "painting"
       ],
       "presetIds": [],
-      "attribution": "Wheat Field with Cypresses - Vincent van Gogh (The Met, CC0)"
+      "attribution": "Wheat Field with Cypresses - Vincent van Gogh (The Met, CC0)",
+      "sha256": "054d66eaa84f0582d2d52439adb8f257016ad437aea72073f1fe1888b90af7a7",
+      "originalFilename": "art_wheat_cypresses.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "avatar_aki_kon",
@@ -2926,7 +2950,11 @@
         "study"
       ],
       "presetIds": [],
-      "attribution": "Historic wooden library hall (Wikimedia Commons, CC BY-SA 4.0)"
+      "attribution": "Historic wooden library hall (Wikimedia Commons, CC BY-SA 4.0)",
+      "sha256": "f4cf9e4239a5caad516f8262c53f982d51a94bd247107750d3de7c4b558994b7",
+      "originalFilename": "book_classic_library.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "book_coffee_study",
@@ -2941,7 +2969,11 @@
         "study"
       ],
       "presetIds": [],
-      "attribution": "Warm cafe reading with coffee photography (Flickr)"
+      "attribution": "Warm cafe reading with coffee photography (Flickr)",
+      "sha256": "a61a32d9d569ffbbdaad727b3fdecf165af5f9979aabbb289451a60bea32b7ab",
+      "originalFilename": "book_coffee_study.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "book_cozy_bookshop",
@@ -2956,7 +2988,11 @@
         "literature"
       ],
       "presetIds": [],
-      "attribution": "Stacked novels on cozy bookshop shelf photography (Flickr)"
+      "attribution": "Stacked novels on cozy bookshop shelf photography (Flickr)",
+      "sha256": "cc9dc56ff52a9f6c128307bee7cb7188045f0dcd3d41c9a09e1c9923188c9fdf",
+      "originalFilename": "book_cozy_bookshop.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "book_open_reading",
@@ -2971,7 +3007,11 @@
         "literature"
       ],
       "presetIds": [],
-      "attribution": "Illuminated open book in atmospheric hall photography (Flickr)"
+      "attribution": "Illuminated open book in atmospheric hall photography (Flickr)",
+      "sha256": "735f21ba17e63dfffdb96a577be863abaad9a93ab8ddfd501dc422f402323529",
+      "originalFilename": "book_open_reading.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "book_vintage_typewriter",
@@ -2986,7 +3026,11 @@
         "writing"
       ],
       "presetIds": [],
-      "attribution": "Monochrome vintage mechanical typewriter keys photography (Flickr)"
+      "attribution": "Monochrome vintage mechanical typewriter keys photography (Flickr)",
+      "sha256": "8fc95f941786423e550c3cf18ce481bc4b364281e9dc596cde443e5e24abf0b1",
+      "originalFilename": "book_vintage_typewriter.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "cpk_yachiyo_mendako",
@@ -3043,7 +3087,11 @@
         "film"
       ],
       "presetIds": [],
-      "attribution": "Vintage 35mm film canisters and analog lenses photography (Flickr)"
+      "attribution": "Vintage 35mm film canisters and analog lenses photography (Flickr)",
+      "sha256": "135d043e51ed2b636147bbc1c1778fb6549cb10f2cd0bfb64d08188dbb4a5497",
+      "originalFilename": "film_35mm_reel.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "film_cinema_projector",
@@ -3058,7 +3106,11 @@
         "film"
       ],
       "presetIds": [],
-      "attribution": "1920s vintage 35mm cinema projector (Wikimedia Commons, CC BY-SA 4.0)"
+      "attribution": "1920s vintage 35mm cinema projector (Wikimedia Commons, CC BY-SA 4.0)",
+      "sha256": "250727e1a38a07816c2148452ed4a6ce62e5f5a439f77d0925775a07918e74e2",
+      "originalFilename": "film_cinema_projector.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "film_clapperboard",
@@ -3073,7 +3125,11 @@
         "film"
       ],
       "presetIds": [],
-      "attribution": "Classic multi-lens vintage movie camera photography (Flickr)"
+      "attribution": "Classic multi-lens vintage movie camera photography (Flickr)",
+      "sha256": "f50ae3594a75d8b5e1400ae123a2811caf4f4580a78987c78780d6dae5f0c5b6",
+      "originalFilename": "film_clapperboard.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "film_movie_theater",
@@ -3088,7 +3144,11 @@
         "film"
       ],
       "presetIds": [],
-      "attribution": "Classic red cinema theater hall photography (Flickr)"
+      "attribution": "Classic red cinema theater hall photography (Flickr)",
+      "sha256": "747a888008e264b535ab80fea88f23073ff9cbe89a658202aa851e283c1522a5",
+      "originalFilename": "film_movie_theater.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "film_neon_marquee",
@@ -3103,7 +3163,11 @@
         "film"
       ],
       "presetIds": [],
-      "attribution": "Retro neon cinema theater marquee photography (Flickr)"
+      "attribution": "Retro neon cinema theater marquee photography (Flickr)",
+      "sha256": "dea0c4ae355801ef67bbcdf24d61de7dd9a1876d265557b5b95bef50987b9b06",
+      "originalFilename": "film_neon_marquee.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "game_chess_board",
@@ -3118,7 +3182,11 @@
         "tabletop"
       ],
       "presetIds": [],
-      "attribution": "Wooden chess board and pieces (Wikimedia Commons, CC BY-SA 4.0)"
+      "attribution": "Wooden chess board and pieces (Wikimedia Commons, CC BY-SA 4.0)",
+      "sha256": "32c3a76c0de52732e971a393b7b837833ada83361ed68ae2ca538d4a30091b4e",
+      "originalFilename": "game_chess_board.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "game_controller",
@@ -3133,7 +3201,11 @@
         "esports"
       ],
       "presetIds": [],
-      "attribution": "Classic PlayStation DualShock controller photography (Flickr)"
+      "attribution": "Classic PlayStation DualShock controller photography (Flickr)",
+      "sha256": "6f0dbcc9b5eba8f7a32743879678fc8863e38a6d3429a32da5e37b13b67a5250",
+      "originalFilename": "game_controller.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "game_mech_keyboard",
@@ -3148,7 +3220,11 @@
         "desk"
       ],
       "presetIds": [],
-      "attribution": "Custom dark mechanical keyboard photography (Flickr)"
+      "attribution": "Custom dark mechanical keyboard photography (Flickr)",
+      "sha256": "86c5e5ae943db141964cf49c7883a2d77bca9d4a6326eed0deb3fb2e4f0901b1",
+      "originalFilename": "game_mech_keyboard.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "game_retro_arcade",
@@ -3163,7 +3239,11 @@
         "retro"
       ],
       "presetIds": [],
-      "attribution": "Neon retro arcade cabinets (Wikimedia Commons, CC BY-SA 4.0)"
+      "attribution": "Neon retro arcade cabinets (Wikimedia Commons, CC BY-SA 4.0)",
+      "sha256": "20f85a404f31a46e7eb786e3f4891c4232de3b42ce228291c1c7def6738c5c28",
+      "originalFilename": "game_retro_arcade.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "game_retro_handheld",
@@ -3178,7 +3258,11 @@
         "retro"
       ],
       "presetIds": [],
-      "attribution": "Classic Nintendo Game Boy and retro handhelds (Wikimedia Commons, CC0)"
+      "attribution": "Classic Nintendo Game Boy and retro handhelds (Wikimedia Commons, CC0)",
+      "sha256": "9e5180f0d78db8806e28347b8b0076d46c856a86b282d763921af22e1d103216",
+      "originalFilename": "game_retro_handheld.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "game_rpg_dice",
@@ -3193,7 +3277,11 @@
         "tabletop"
       ],
       "presetIds": [],
-      "attribution": "Sunlit D20 polyhedral tabletop RPG die photography (Flickr)"
+      "attribution": "Sunlit D20 polyhedral tabletop RPG die photography (Flickr)",
+      "sha256": "470b5b0a4c276bc6daa762cd0c4c0ffc741f9f30f3f7090b4e92e81d71f80795",
+      "originalFilename": "game_rpg_dice.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "music_analog_synth",
@@ -3208,7 +3296,11 @@
         "electronic"
       ],
       "presetIds": [],
-      "attribution": "Live modular synthesizer stage photography (Flickr)"
+      "attribution": "Live modular synthesizer stage photography (Flickr)",
+      "sha256": "2d11aee24c1ab7dd08125ddac98dda605d951466678979e1f9044006f450d451",
+      "originalFilename": "music_analog_synth.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "music_cassette_tape",
@@ -3223,7 +3315,11 @@
         "retro"
       ],
       "presetIds": [],
-      "attribution": "Vintage Panasonic cassette player photography (Flickr)"
+      "attribution": "Vintage Panasonic cassette player photography (Flickr)",
+      "sha256": "2bd3e32b2a784bd3e71e0571b8fa2937adf93e0e25345dd5fe3d71acbe3575a3",
+      "originalFilename": "music_cassette_tape.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "music_concert_stage",
@@ -3238,7 +3334,11 @@
         "concert"
       ],
       "presetIds": [],
-      "attribution": "Golden backlit live stage guitarist photography (Flickr)"
+      "attribution": "Golden backlit live stage guitarist photography (Flickr)",
+      "sha256": "9e72302c225732b6ea08ef80ad2a00ef3894a15cb13081767859b954f79bc2b6",
+      "originalFilename": "music_concert_stage.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "music_electric_guitar",
@@ -3253,7 +3353,11 @@
         "concert"
       ],
       "presetIds": [],
-      "attribution": "Monochrome live electric guitar performance photography (Flickr)"
+      "attribution": "Monochrome live electric guitar performance photography (Flickr)",
+      "sha256": "b097b1c11b9fe5aab8761537df8b7e4dd41e3e06b10b1527a7ccecaa30801097",
+      "originalFilename": "music_electric_guitar.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "music_grand_piano",
@@ -3268,7 +3372,11 @@
         "classical"
       ],
       "presetIds": [],
-      "attribution": "Steinway grand piano keys close-up photography (Flickr)"
+      "attribution": "Steinway grand piano keys close-up photography (Flickr)",
+      "sha256": "30c189a2899624885a7aa524f8f96a1199c08708f554d44dbabe97c2d0264dea",
+      "originalFilename": "music_grand_piano.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "music_vinyl_turntable",
@@ -3283,7 +3391,11 @@
         "lofi"
       ],
       "presetIds": [],
-      "attribution": "Vinyl record spinning on wooden turntable photography (Flickr)"
+      "attribution": "Vinyl record spinning on wooden turntable photography (Flickr)",
+      "sha256": "a235c27310e2da6350b04433569701f004a88e85d80f1f32d503a92aa220284a",
+      "originalFilename": "music_vinyl_turntable.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "small_cassette",
@@ -3298,7 +3410,11 @@
         "retro"
       ],
       "presetIds": [],
-      "attribution": "Classic Sony Walkman cassette player photography (Flickr)"
+      "attribution": "Classic Sony Walkman cassette player photography (Flickr)",
+      "sha256": "d57a4d0f45aaada2074e103f1323ab2f1aa62a26e0e80a305e83407b3a74722a",
+      "originalFilename": "small_cassette.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "small_chess_knight",
@@ -3312,7 +3428,11 @@
         "gaming"
       ],
       "presetIds": [],
-      "attribution": "Chess game board close-up photography (Flickr)"
+      "attribution": "Chess game board close-up photography (Flickr)",
+      "sha256": "4031b3c73ce5387e030d60f116587ac25063f1a90c02a49b72c4f6fe1c8b94a6",
+      "originalFilename": "small_chess_knight.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "small_coffee_cup",
@@ -3327,7 +3447,11 @@
         "lofi"
       ],
       "presetIds": [],
-      "attribution": "Warm latte art coffee cup photography (Flickr)"
+      "attribution": "Warm latte art coffee cup photography (Flickr)",
+      "sha256": "6428a28b7a621709822dd333fd7b97eaefa3d13138a32be5cd1b3bcdc28f51cc",
+      "originalFilename": "small_coffee_cup.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "small_controller",
@@ -3341,7 +3465,11 @@
         "gaming"
       ],
       "presetIds": [],
-      "attribution": "Retro GameCube controllers close-up photography (Flickr)"
+      "attribution": "Retro GameCube controllers close-up photography (Flickr)",
+      "sha256": "adba6ea57ddcb5a9bb03d9bf62b9bb38dcfdc6c6feebbee504b509dc2184d77a",
+      "originalFilename": "small_controller.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "small_film_reel",
@@ -3355,7 +3483,11 @@
         "cinema"
       ],
       "presetIds": [],
-      "attribution": "Classic black 35mm film camera photography (Flickr)"
+      "attribution": "Classic black 35mm film camera photography (Flickr)",
+      "sha256": "b4728f1667484a295fe5f60fd9051064092fe91c342de37f3bb1fc3249a96e64",
+      "originalFilename": "small_film_reel.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "small_guitar",
@@ -3369,7 +3501,11 @@
         "music"
       ],
       "presetIds": [],
-      "attribution": "Acoustic resonator guitar still-life photography (Flickr)"
+      "attribution": "Acoustic resonator guitar still-life photography (Flickr)",
+      "sha256": "51c785a4baf5523dc91db2337fba047c44781aa809b239b16a6252d72be983b2",
+      "originalFilename": "small_guitar.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "small_headphones",
@@ -3378,13 +3514,17 @@
       "animated": false,
       "width": 256,
       "height": 256,
-      "sizeBytes": 35481,
+      "sizeBytes": 37531,
       "categories": [
         "music",
         "gaming"
       ],
       "presetIds": [],
-      "attribution": "Black studio monitor headphones photography (Flickr)"
+      "attribution": "Black studio monitor headphones photography (Flickr)",
+      "sha256": "f1c983fc066edb3d7eac0e84739673ab4673e2f558600bea969b4d7b876218d3",
+      "originalFilename": "small_headphones.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "small_moon_night",
@@ -3399,7 +3539,11 @@
         "fine_art"
       ],
       "presetIds": [],
-      "attribution": "Full moon silhouette night photography (Flickr)"
+      "attribution": "Full moon silhouette night photography (Flickr)",
+      "sha256": "38d2fbec85ee9b86f684a40427395d493943fe3eb4e86c2ae795b6116da1dadd",
+      "originalFilename": "small_moon_night.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "small_open_book",
@@ -3413,7 +3557,11 @@
         "books"
       ],
       "presetIds": [],
-      "attribution": "Open vintage book pages with pressed flower photography (Flickr)"
+      "attribution": "Open vintage book pages with pressed flower photography (Flickr)",
+      "sha256": "9ab7fa0d63a2a5ff4745274e5c29468ee5e3b8d4f0e99fbdf63908c3defd3661",
+      "originalFilename": "small_open_book.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "small_palette",
@@ -3427,7 +3575,11 @@
         "fine_art"
       ],
       "presetIds": [],
-      "attribution": "Historic wooden oil painter palette (Wikimedia Commons, CC BY 4.0)"
+      "attribution": "Historic wooden oil painter palette (Wikimedia Commons, CC BY 4.0)",
+      "sha256": "09bf320675db697f7164cca66c3fe298e975b80c7b02318e19411bbf88a920e7",
+      "originalFilename": "small_palette.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "small_piano",
@@ -3441,7 +3593,11 @@
         "music"
       ],
       "presetIds": [],
-      "attribution": "Piano keys performance close-up photography (Flickr)"
+      "attribution": "Piano keys performance close-up photography (Flickr)",
+      "sha256": "316c302c5d3c2133cc7e660cb3f3f9c983ff05b69dad3406677a8925a3e4b59b",
+      "originalFilename": "small_piano.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     },
     {
       "id": "small_vinyl",
@@ -3455,7 +3611,11 @@
         "music"
       ],
       "presetIds": [],
-      "attribution": "Spinning vinyl record platter close-up photography (Flickr)"
+      "attribution": "Spinning vinyl record platter close-up photography (Flickr)",
+      "sha256": "a78c9a08b7f6646e158785da9be8004e88df85d3ebf2c2bdbb6bf386db131a66",
+      "originalFilename": "small_vinyl.png",
+      "frameCount": 1,
+      "permission": "owner-authorized-public"
     }
   ],
   "version": 2
